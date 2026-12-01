@@ -1,0 +1,20 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build C++",
+            "type": "shell",
+            "command": "g++ -std=c++20 -g '${file}' -o /tmp/sol.out"
+        },
+        {
+            "label": "Diff Output",
+            "type": "shell",
+            "command": "diff -wu '${workspaceFolder}/output.txt' /tmp/actual.txt && echo 'PASSED'",
+            "presentation": {
+                "reveal": "always",
+                "panel": "dedicated",
+                "clear": true
+            }
+        }
+    ]
+}

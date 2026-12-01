@@ -1,0 +1,44 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "auto",
+            "type": "auto-debug",
+            "request": "launch",
+            "map": {
+                "*.py": "Python: Current File",
+                "*.cpp": "C++: Current File"
+            }
+        },
+        {
+            "name": "Python: Current File",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${file}",
+            "console": "integratedTerminal",
+            "args": [
+                "<",
+                "${workspaceFolder}/input.txt",
+                ">",
+                "/tmp/actual.txt"
+            ],
+            "postDebugTask": "Diff Output"
+        },
+        {
+            "name": "C++: Current File",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "/tmp/sol.out",
+            "args": [
+                "<",
+                "${workspaceFolder}/input.txt",
+                ">",
+                "/tmp/actual.txt"
+            ],
+            "cwd": "${workspaceFolder}",
+            "MIMode": "lldb",
+            "preLaunchTask": "Build C++",
+            "postDebugTask": "Diff Output"
+        }
+    ]
+}
