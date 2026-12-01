@@ -1,6 +1,8 @@
 .out
 .cph
 
+advent-of-code/**/inputs/
+
 project-euler/*
 !project-euler/0001-0100/
 
