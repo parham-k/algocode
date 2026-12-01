@@ -7,7 +7,8 @@
             "request": "launch",
             "map": {
                 "*.py": "Python: Current File",
-                "*.cpp": "C++: Current File"
+                "*.cpp": "C++: Current File",
+                "*.c": "C: Current File"
             }
         },
         {
@@ -38,6 +39,22 @@
             "cwd": "${workspaceFolder}",
             "MIMode": "lldb",
             "preLaunchTask": "Build C++",
+            "postDebugTask": "Diff Output"
+        },
+        {
+            "name": "C: Current File",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "/tmp/sol.out",
+            "args": [
+                "<",
+                "${workspaceFolder}/input.txt",
+                ">",
+                "/tmp/actual.txt"
+            ],
+            "cwd": "${workspaceFolder}",
+            "MIMode": "lldb",
+            "preLaunchTask": "Build C",
             "postDebugTask": "Diff Output"
         }
     ]
