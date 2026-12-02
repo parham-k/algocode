@@ -12,6 +12,8 @@ In an era where AI can spit out solutions in seconds, this repo is my way of kee
 
 `.vscode` contains configuration files to run, debug, and test the currently open `.cpp` or `.py` file with a keyboard shortcut using the **Auto Debug** extension.
 
+**Reusable ideas and implementations are all in [`notes/`](notes/README.md).**
+
 ### Usage
 
 1. Paste the sample input into `input.txt` and the expected output into `output.txt` in the root directory (both are gitignored).

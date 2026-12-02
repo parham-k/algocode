@@ -28,4 +28,4 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git diff --quiet README.md || (git add README.md && git commit -m "Update stats [skip ci]" && git push)
+          git diff --quiet README.md notes/README.md || (git add README.md notes/README.md && git commit -m "Update stats [skip ci]" && git push)
