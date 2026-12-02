@@ -7,4 +7,7 @@ Concise, reusable notes on algorithms, data structures, and implementation trick
 <!-- NOTES:START -->
 ### Combinatorics
 * [Next & Previous Permutation](combinatorics/next-prev-permutation.md)
+
+### Math
+* [Modular Exponentiation (`powmod`)](math/modular-exponentiation.md)
 <!-- NOTES:END -->
