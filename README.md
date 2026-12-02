@@ -1,7 +1,7 @@
 # Algorithm and Coding Problems
 
 <!-- BADGES:START -->
-![Total Solved](https://img.shields.io/badge/Total%20Solved-42-brightgreen) ![Current Streak](https://img.shields.io/badge/Current%20Streak-3d-orange) ![Longest Streak](https://img.shields.io/badge/Longest%20Streak-3d-blue) ![Median / Active Day](https://img.shields.io/badge/Median%20/%20Active%20Day-11-purple)
+![Total Solved](https://img.shields.io/badge/Total%20Solved-43-brightgreen) ![Current Streak](https://img.shields.io/badge/Current%20Streak-3d-orange) ![Longest Streak](https://img.shields.io/badge/Longest%20Streak-3d-blue) ![Median / Active Day](https://img.shields.io/badge/Median%20/%20Active%20Day-11-purple)
 <!-- BADGES:END -->
 
 A personal archive of my solutions to algorithmic and coding problems, written (mostly) in C++ and Python.
@@ -31,16 +31,16 @@ VS Code will automatically:
 | :--- | :---: | :---: | :---: | :---: |
 | Advent of Code | 0 | 2 | 0 | **2** |
 | Codeforces | 11 | 20 | 0 | **31** |
-| CSES | 0 | 0 | 9 | **9** |
-| **Total** | **11** | **22** | **9** | **42** |
+| CSES | 0 | 0 | 10 | **10** |
+| **Total** | **11** | **22** | **10** | **43** |
 
 ### Recent Solves
 
 | Date | Site | Problem | Language |
 | :--- | :--- | :--- | :---: |
+| 2026-12-02 | CSES | [`1618_trailing_zeros`](cses/01-introductory-problems/1618_trailing_zeros.c) | C |
 | 2026-12-02 | Advent of Code | [`day02`](advent-of-code/2026/day02.py) | Python |
 | 2026-12-02 | CSES | [`1617_bit_strings`](cses/01-introductory-problems/1617_bit_strings.c) | C |
 | 2026-12-02 | CSES | [`1092_two_sets`](cses/01-introductory-problems/1092_two_sets.c) | C |
 | 2026-12-01 | CSES | [`1072_two_knights`](cses/01-introductory-problems/1072_two_knights.c) | C |
-| 2026-12-01 | CSES | [`1071_number_spiral`](cses/01-introductory-problems/1071_number_spiral.c) | C |
 <!-- STATS:END -->
