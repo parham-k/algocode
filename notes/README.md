@@ -5,4 +5,6 @@ Concise, reusable notes on algorithms, data structures, and implementation trick
 ## Index
 
 <!-- NOTES:START -->
+### Combinatorics
+* [Next & Previous Permutation](combinatorics/next-prev-permutation.md)
 <!-- NOTES:END -->
