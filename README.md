@@ -1,7 +1,7 @@
 # Algorithm and Coding Problems
 
 <!-- BADGES:START -->
-![Total Solved](https://img.shields.io/badge/Total%20Solved-43-brightgreen) ![Current Streak](https://img.shields.io/badge/Current%20Streak-2d-orange) ![Longest Streak](https://img.shields.io/badge/Longest%20Streak-2d-blue) ![Median / Active Day](https://img.shields.io/badge/Median%20/%20Active%20Day-18.5-purple)
+![Total Solved](https://img.shields.io/badge/Total%20Solved-37-brightgreen) ![Current Streak](https://img.shields.io/badge/Current%20Streak-2d-orange) ![Longest Streak](https://img.shields.io/badge/Longest%20Streak-2d-blue) ![Median / Active Day](https://img.shields.io/badge/Median%20/%20Active%20Day-18.5-purple)
 <!-- BADGES:END -->
 
 A personal archive of my solutions to algorithmic and coding problems, written (mostly) in C++ and Python.
@@ -32,8 +32,7 @@ VS Code will automatically:
 | Advent of Code | 0 | 1 | 0 | **1** |
 | Codeforces | 11 | 20 | 0 | **31** |
 | CSES | 0 | 0 | 5 | **5** |
-| Project Euler | 0 | 6 | 0 | **6** |
-| **Total** | **11** | **27** | **5** | **43** |
+| **Total** | **11** | **21** | **5** | **37** |
 
 ### Recent Solves
 
