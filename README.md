@@ -1,7 +1,7 @@
 # Algorithm and Coding Problems
 
 <!-- BADGES:START -->
-![Total Solved](https://img.shields.io/badge/Total%20Solved-44-brightgreen) ![Current Streak](https://img.shields.io/badge/Current%20Streak-3d-orange) ![Longest Streak](https://img.shields.io/badge/Longest%20Streak-3d-blue) ![Median / Active Day](https://img.shields.io/badge/Median%20/%20Active%20Day-11-purple) [![Notes](https://img.shields.io/badge/Notes-2-teal)](notes/README.md)
+![Total Solved](https://img.shields.io/badge/Total%20Solved-46-brightgreen) ![Current Streak](https://img.shields.io/badge/Current%20Streak-3d-orange) ![Longest Streak](https://img.shields.io/badge/Longest%20Streak-3d-blue) ![Median / Active Day](https://img.shields.io/badge/Median%20/%20Active%20Day-11-purple) [![Notes](https://img.shields.io/badge/Notes-2-teal)](notes/README.md)
 <!-- BADGES:END -->
 
 A personal archive of my solutions to algorithmic and coding problems, written (mostly) in C++ and Python.
@@ -32,17 +32,17 @@ VS Code will automatically:
 | Site | C++ | Python | C | Total |
 | :--- | :---: | :---: | :---: | :---: |
 | Advent of Code | 0 | 2 | 0 | **2** |
-| Codeforces | 11 | 20 | 0 | **31** |
-| CSES | 0 | 0 | 11 | **11** |
-| **Total** | **11** | **22** | **11** | **44** |
+| Codeforces | 12 | 20 | 0 | **32** |
+| CSES | 0 | 0 | 12 | **12** |
+| **Total** | **12** | **22** | **12** | **46** |
 
 ### Recent Solves
 
 | Date | Site | Problem | Language |
 | :--- | :--- | :--- | :---: |
+| 2026-12-02 | CSES | [`1755_palindrome_reorder`](cses/01-introductory-problems/1755_palindrome_reorder.c) | C |
+| 2026-12-02 | Codeforces | [`2275D`](codeforces/2275D.cpp) | C++ |
 | 2026-12-02 | CSES | [`1754_coin_piles`](cses/01-introductory-problems/1754_coin_piles.c) | C |
 | 2026-12-02 | CSES | [`1618_trailing_zeros`](cses/01-introductory-problems/1618_trailing_zeros.c) | C |
 | 2026-12-02 | Advent of Code | [`day02`](advent-of-code/2026/day02.py) | Python |
-| 2026-12-02 | CSES | [`1617_bit_strings`](cses/01-introductory-problems/1617_bit_strings.c) | C |
-| 2026-12-02 | CSES | [`1092_two_sets`](cses/01-introductory-problems/1092_two_sets.c) | C |
 <!-- STATS:END -->
