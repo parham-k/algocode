@@ -1,7 +1,7 @@
 # Algorithm and Coding Problems
 
 <!-- BADGES:START -->
-![Total Solved](https://img.shields.io/badge/Total%20Solved-49-brightgreen) ![Current Streak](https://img.shields.io/badge/Current%20Streak-3d-orange) ![Longest Streak](https://img.shields.io/badge/Longest%20Streak-3d-blue) ![Median / Active Day](https://img.shields.io/badge/Median%20/%20Active%20Day-11-purple) [![Notes](https://img.shields.io/badge/Notes-2-teal)](notes/README.md)
+![Total Solved](https://img.shields.io/badge/Total%20Solved-52-brightgreen) ![Current Streak](https://img.shields.io/badge/Current%20Streak-1d-orange) ![Longest Streak](https://img.shields.io/badge/Longest%20Streak-3d-blue) ![Median / Active Day](https://img.shields.io/badge/Median%20/%20Active%20Day-10.5-purple) [![Notes](https://img.shields.io/badge/Notes-2-teal)](notes/README.md)
 <!-- BADGES:END -->
 
 A personal archive of my solutions to algorithmic and coding problems, written (mostly) in C++ and Python.
@@ -31,18 +31,18 @@ VS Code will automatically:
 <!-- STATS:START -->
 | Site | C++ | Python | C | Total |
 | :--- | :---: | :---: | :---: | :---: |
-| Advent of Code | 0 | 3 | 0 | **3** |
+| Advent of Code | 0 | 4 | 0 | **4** |
 | Codeforces | 12 | 20 | 0 | **32** |
-| CSES | 0 | 0 | 14 | **14** |
-| **Total** | **12** | **23** | **14** | **49** |
+| CSES | 0 | 0 | 16 | **16** |
+| **Total** | **12** | **24** | **16** | **52** |
 
 ### Recent Solves
 
 | Date | Site | Problem | Language |
 | :--- | :--- | :--- | :---: |
+| 2026-12-04 | Advent of Code | [`day04`](advent-of-code/2026/day04.py) | Python |
+| 2026-12-04 | CSES | [`1090_ferris_wheel`](cses/02-sorting-and-searching/1090_ferris_wheel.c) | C |
+| 2026-12-04 | CSES | [`1084_apartments`](cses/02-sorting-and-searching/1084_apartments.c) | C |
 | 2026-12-02 | CSES | [`1621_distinct_numbers`](cses/02-sorting-and-searching/1621_distinct_numbers.c) | C |
 | 2026-12-02 | Advent of Code | [`day03`](advent-of-code/2026/day03.py) | Python |
-| 2026-12-02 | CSES | [`2205_gray_code`](cses/01-introductory-problems/2205_gray_code.c) | C |
-| 2026-12-02 | CSES | [`1755_palindrome_reorder`](cses/01-introductory-problems/1755_palindrome_reorder.c) | C |
-| 2026-12-02 | Codeforces | [`2275D`](codeforces/2275D.cpp) | C++ |
 <!-- STATS:END -->
