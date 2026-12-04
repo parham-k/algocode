@@ -8,6 +8,9 @@ Concise, reusable notes on algorithms, data structures, and implementation trick
 ### Combinatorics
 * [Next & Previous Permutation](combinatorics/next-prev-permutation.md)
 
+### Data Structures
+* [Multiset (`std::multiset`)](data-structures/multiset.md)
+
 ### Math
 * [Modular Exponentiation (`powmod`)](math/modular-exponentiation.md)
 <!-- NOTES:END -->
