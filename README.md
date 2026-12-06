@@ -1,7 +1,7 @@
 # Algorithm and Coding Problems
 
 <!-- BADGES:START -->
-![Total Solved](https://img.shields.io/badge/Total%20Solved-58-brightgreen) ![Current Streak](https://img.shields.io/badge/Current%20Streak-2d-orange) ![Longest Streak](https://img.shields.io/badge/Longest%20Streak-3d-blue) ![Median / Active Day](https://img.shields.io/badge/Median%20/%20Active%20Day-10-purple) [![Notes](https://img.shields.io/badge/Notes-3-teal)](notes/README.md)
+![Total Solved](https://img.shields.io/badge/Total%20Solved-60-brightgreen) ![Current Streak](https://img.shields.io/badge/Current%20Streak-2d-orange) ![Longest Streak](https://img.shields.io/badge/Longest%20Streak-3d-blue) ![Median / Active Day](https://img.shields.io/badge/Median%20/%20Active%20Day-10-purple) [![Notes](https://img.shields.io/badge/Notes-3-teal)](notes/README.md)
 <!-- BADGES:END -->
 
 A personal archive of my solutions to algorithmic and coding problems, written (mostly) in C++ and Python.
@@ -33,16 +33,16 @@ VS Code will automatically:
 | :--- | :---: | :---: | :---: | :---: |
 | Advent of Code | 0 | 5 | 0 | **5** |
 | Codeforces | 12 | 20 | 0 | **32** |
-| CSES | 2 | 0 | 19 | **21** |
-| **Total** | **14** | **25** | **19** | **58** |
+| CSES | 4 | 0 | 19 | **23** |
+| **Total** | **16** | **25** | **19** | **60** |
 
 ### Recent Solves
 
 | Date | Site | Problem | Language |
 | :--- | :--- | :--- | :---: |
+| 2026-12-05 | CSES | [`1640_sum_of_two_values`](cses/02-sorting-and-searching/1640_sum_of_two_values.cpp) | C++ |
+| 2026-12-05 | CSES | [`1629_movie_festival`](cses/02-sorting-and-searching/1629_movie_festival.cpp) | C++ |
 | 2026-12-05 | CSES | [`1623_apple_division`](cses/01-introductory-problems/1623_apple_division.c) | C |
 | 2026-12-05 | CSES | [`1622_creating_strings`](cses/01-introductory-problems/1622_creating_strings.c) | C |
 | 2026-12-05 | CSES | [`2165_tower_of_hanoi`](cses/01-introductory-problems/2165_tower_of_hanoi.c) | C |
-| 2026-12-04 | Advent of Code | [`day05`](advent-of-code/2026/day05.py) | Python |
-| 2026-12-04 | CSES | [`1619_restaurant_customers`](cses/02-sorting-and-searching/1619_restaurant_customers.cpp) | C++ |
 <!-- STATS:END -->
