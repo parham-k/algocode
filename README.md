@@ -1,7 +1,7 @@
 # Algorithm and Coding Problems
 
 <!-- BADGES:START -->
-![Total Solved](https://img.shields.io/badge/Total%20Solved-60-brightgreen) ![Current Streak](https://img.shields.io/badge/Current%20Streak-2d-orange) ![Longest Streak](https://img.shields.io/badge/Longest%20Streak-3d-blue) ![Median / Active Day](https://img.shields.io/badge/Median%20/%20Active%20Day-10-purple) [![Notes](https://img.shields.io/badge/Notes-3-teal)](notes/README.md)
+![Total Solved](https://img.shields.io/badge/Total%20Solved-63-brightgreen) ![Current Streak](https://img.shields.io/badge/Current%20Streak-3d-orange) ![Longest Streak](https://img.shields.io/badge/Longest%20Streak-3d-blue) ![Median / Active Day](https://img.shields.io/badge/Median%20/%20Active%20Day-8.5-purple) [![Notes](https://img.shields.io/badge/Notes-3-teal)](notes/README.md)
 <!-- BADGES:END -->
 
 A personal archive of my solutions to algorithmic and coding problems, written (mostly) in C++ and Python.
@@ -31,18 +31,18 @@ VS Code will automatically:
 <!-- STATS:START -->
 | Site | C++ | Python | C | Total |
 | :--- | :---: | :---: | :---: | :---: |
-| Advent of Code | 0 | 5 | 0 | **5** |
+| Advent of Code | 0 | 6 | 0 | **6** |
 | Codeforces | 12 | 20 | 0 | **32** |
-| CSES | 4 | 0 | 19 | **23** |
-| **Total** | **16** | **25** | **19** | **60** |
+| CSES | 4 | 0 | 21 | **25** |
+| **Total** | **16** | **26** | **21** | **63** |
 
 ### Recent Solves
 
 | Date | Site | Problem | Language |
 | :--- | :--- | :--- | :---: |
+| 2026-12-06 | Advent of Code | [`day06`](advent-of-code/2026/day06.py) | Python |
+| 2026-12-05 | CSES | [`1074_stick_lengths`](cses/02-sorting-and-searching/1074_stick_lengths.c) | C |
+| 2026-12-05 | CSES | [`1643_maximum_subarray_sum`](cses/02-sorting-and-searching/1643_maximum_subarray_sum.c) | C |
 | 2026-12-05 | CSES | [`1640_sum_of_two_values`](cses/02-sorting-and-searching/1640_sum_of_two_values.cpp) | C++ |
 | 2026-12-05 | CSES | [`1629_movie_festival`](cses/02-sorting-and-searching/1629_movie_festival.cpp) | C++ |
-| 2026-12-05 | CSES | [`1623_apple_division`](cses/01-introductory-problems/1623_apple_division.c) | C |
-| 2026-12-05 | CSES | [`1622_creating_strings`](cses/01-introductory-problems/1622_creating_strings.c) | C |
-| 2026-12-05 | CSES | [`2165_tower_of_hanoi`](cses/01-introductory-problems/2165_tower_of_hanoi.c) | C |
 <!-- STATS:END -->
