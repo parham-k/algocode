@@ -1,7 +1,7 @@
 # Algorithm and Coding Problems
 
 <!-- BADGES:START -->
-![Total Solved](https://img.shields.io/badge/Total%20Solved-63-brightgreen) ![Current Streak](https://img.shields.io/badge/Current%20Streak-3d-orange) ![Longest Streak](https://img.shields.io/badge/Longest%20Streak-3d-blue) ![Median / Active Day](https://img.shields.io/badge/Median%20/%20Active%20Day-8.5-purple) [![Notes](https://img.shields.io/badge/Notes-3-teal)](notes/README.md)
+![Total Solved](https://img.shields.io/badge/Total%20Solved-66-brightgreen) ![Current Streak](https://img.shields.io/badge/Current%20Streak-4d-orange) ![Longest Streak](https://img.shields.io/badge/Longest%20Streak-4d-blue) ![Median / Active Day](https://img.shields.io/badge/Median%20/%20Active%20Day-7-purple) [![Notes](https://img.shields.io/badge/Notes-3-teal)](notes/README.md)
 <!-- BADGES:END -->
 
 A personal archive of my solutions to algorithmic and coding problems, written (mostly) in C++ and Python.
@@ -31,18 +31,18 @@ VS Code will automatically:
 <!-- STATS:START -->
 | Site | C++ | Python | C | Total |
 | :--- | :---: | :---: | :---: | :---: |
-| Advent of Code | 0 | 6 | 0 | **6** |
+| Advent of Code | 0 | 7 | 0 | **7** |
 | Codeforces | 12 | 20 | 0 | **32** |
-| CSES | 4 | 0 | 21 | **25** |
-| **Total** | **16** | **26** | **21** | **63** |
+| CSES | 5 | 0 | 22 | **27** |
+| **Total** | **17** | **27** | **22** | **66** |
 
 ### Recent Solves
 
 | Date | Site | Problem | Language |
 | :--- | :--- | :--- | :---: |
+| 2026-12-07 | Advent of Code | [`day07`](advent-of-code/2026/day07.py) | Python |
+| 2026-12-07 | CSES | [`2216_collecting_numbers`](cses/02-sorting-and-searching/2216_collecting_numbers.c) | C |
+| 2026-12-07 | CSES | [`2183_missing_coin_sum`](cses/02-sorting-and-searching/2183_missing_coin_sum.cpp) | C++ |
 | 2026-12-06 | Advent of Code | [`day06`](advent-of-code/2026/day06.py) | Python |
 | 2026-12-05 | CSES | [`1074_stick_lengths`](cses/02-sorting-and-searching/1074_stick_lengths.c) | C |
-| 2026-12-05 | CSES | [`1643_maximum_subarray_sum`](cses/02-sorting-and-searching/1643_maximum_subarray_sum.c) | C |
-| 2026-12-05 | CSES | [`1640_sum_of_two_values`](cses/02-sorting-and-searching/1640_sum_of_two_values.cpp) | C++ |
-| 2026-12-05 | CSES | [`1629_movie_festival`](cses/02-sorting-and-searching/1629_movie_festival.cpp) | C++ |
 <!-- STATS:END -->
