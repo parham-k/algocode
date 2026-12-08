@@ -1,7 +1,7 @@
 # Algorithm and Coding Problems
 
 <!-- BADGES:START -->
-![Total Solved](https://img.shields.io/badge/Total%20Solved-70-brightgreen) ![Current Streak](https://img.shields.io/badge/Current%20Streak-4d-orange) ![Longest Streak](https://img.shields.io/badge/Longest%20Streak-4d-blue) ![Median / Active Day](https://img.shields.io/badge/Median%20/%20Active%20Day-7-purple) [![Notes](https://img.shields.io/badge/Notes-3-teal)](notes/README.md)
+![Total Solved](https://img.shields.io/badge/Total%20Solved-70-brightgreen) ![Current Streak](https://img.shields.io/badge/Current%20Streak-4d-orange) ![Longest Streak](https://img.shields.io/badge/Longest%20Streak-4d-blue) ![Median / Active Day](https://img.shields.io/badge/Median%20/%20Active%20Day-7-purple) [![Notes](https://img.shields.io/badge/Notes-4-teal)](notes/README.md)
 <!-- BADGES:END -->
 
 A personal archive of my solutions to algorithmic and coding problems, written (mostly) in C++ and Python.
