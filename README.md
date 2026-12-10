@@ -1,7 +1,7 @@
 # Algorithm and Coding Problems
 
 <!-- BADGES:START -->
-![Total Solved](https://img.shields.io/badge/Total%20Solved-73-brightgreen) ![Current Streak](https://img.shields.io/badge/Current%20Streak-1d-orange) ![Longest Streak](https://img.shields.io/badge/Longest%20Streak-5d-blue) ![Median / Active Day](https://img.shields.io/badge/Median%20/%20Active%20Day-7-purple) [![Notes](https://img.shields.io/badge/Notes-4-teal)](notes/README.md)
+![Total Solved](https://img.shields.io/badge/Total%20Solved-75-brightgreen) ![Current Streak](https://img.shields.io/badge/Current%20Streak-1d-orange) ![Longest Streak](https://img.shields.io/badge/Longest%20Streak-5d-blue) ![Median / Active Day](https://img.shields.io/badge/Median%20/%20Active%20Day-7-purple) [![Notes](https://img.shields.io/badge/Notes-4-teal)](notes/README.md)
 <!-- BADGES:END -->
 
 A personal archive of my solutions to algorithmic and coding problems, written (mostly) in C++ and Python.
@@ -33,16 +33,16 @@ VS Code will automatically:
 | :--- | :---: | :---: | :---: | :---: |
 | Advent of Code | 0 | 10 | 0 | **10** |
 | Codeforces | 13 | 20 | 2 | **35** |
-| CSES | 6 | 0 | 22 | **28** |
-| **Total** | **19** | **30** | **24** | **73** |
+| CSES | 6 | 0 | 24 | **30** |
+| **Total** | **19** | **30** | **26** | **75** |
 
 ### Recent Solves
 
 | Date | Site | Problem | Language |
 | :--- | :--- | :--- | :---: |
+| 2026-12-10 | CSES | [`3419_mex_grid_construction`](cses/01-introductory-problems/3419_mex_grid_construction.c) | C |
+| 2026-12-10 | CSES | [`3399_raab_game_i`](cses/01-introductory-problems/3399_raab_game_i.c) | C |
 | 2026-12-10 | Advent of Code | [`day10`](advent-of-code/2026/day10.py) | Python |
 | 2026-12-10 | Advent of Code | [`day09`](advent-of-code/2026/day09.py) | Python |
 | 2026-12-08 | Advent of Code | [`day08`](advent-of-code/2026/day08.py) | Python |
-| 2026-12-07 | CSES | [`1624_chessboard_and_queens`](cses/01-introductory-problems/1624_chessboard_and_queens.cpp) | C++ |
-| 2026-12-07 | Codeforces | [`2294C`](codeforces/2294C.cpp) | C++ |
 <!-- STATS:END -->
