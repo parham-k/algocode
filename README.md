@@ -1,7 +1,7 @@
 # Algorithm and Coding Problems
 
 <!-- BADGES:START -->
-![Total Solved](https://img.shields.io/badge/Total%20Solved-71-brightgreen) ![Current Streak](https://img.shields.io/badge/Current%20Streak-5d-orange) ![Longest Streak](https://img.shields.io/badge/Longest%20Streak-5d-blue) ![Median / Active Day](https://img.shields.io/badge/Median%20/%20Active%20Day-7-purple) [![Notes](https://img.shields.io/badge/Notes-4-teal)](notes/README.md)
+![Total Solved](https://img.shields.io/badge/Total%20Solved-73-brightgreen) ![Current Streak](https://img.shields.io/badge/Current%20Streak-1d-orange) ![Longest Streak](https://img.shields.io/badge/Longest%20Streak-5d-blue) ![Median / Active Day](https://img.shields.io/badge/Median%20/%20Active%20Day-7-purple) [![Notes](https://img.shields.io/badge/Notes-4-teal)](notes/README.md)
 <!-- BADGES:END -->
 
 A personal archive of my solutions to algorithmic and coding problems, written (mostly) in C++ and Python.
@@ -31,18 +31,18 @@ VS Code will automatically:
 <!-- STATS:START -->
 | Site | C++ | Python | C | Total |
 | :--- | :---: | :---: | :---: | :---: |
-| Advent of Code | 0 | 8 | 0 | **8** |
+| Advent of Code | 0 | 10 | 0 | **10** |
 | Codeforces | 13 | 20 | 2 | **35** |
 | CSES | 6 | 0 | 22 | **28** |
-| **Total** | **19** | **28** | **24** | **71** |
+| **Total** | **19** | **30** | **24** | **73** |
 
 ### Recent Solves
 
 | Date | Site | Problem | Language |
 | :--- | :--- | :--- | :---: |
+| 2026-12-10 | Advent of Code | [`day10`](advent-of-code/2026/day10.py) | Python |
+| 2026-12-10 | Advent of Code | [`day09`](advent-of-code/2026/day09.py) | Python |
 | 2026-12-08 | Advent of Code | [`day08`](advent-of-code/2026/day08.py) | Python |
 | 2026-12-07 | CSES | [`1624_chessboard_and_queens`](cses/01-introductory-problems/1624_chessboard_and_queens.cpp) | C++ |
 | 2026-12-07 | Codeforces | [`2294C`](codeforces/2294C.cpp) | C++ |
-| 2026-12-07 | Codeforces | [`2294B`](codeforces/2294B.c) | C |
-| 2026-12-07 | Codeforces | [`2294A`](codeforces/2294A.c) | C |
 <!-- STATS:END -->
