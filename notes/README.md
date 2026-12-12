@@ -12,6 +12,9 @@ Concise, reusable notes on algorithms, data structures, and implementation trick
 * [Anti-Hash Hacks (Worst-Case Hash Collisions)](data-structures/hash-collisions.md)
 * [Multiset (`std::multiset`)](data-structures/multiset.md)
 
+### Io
+* [Fast C Input: Strings & 2D Char Grids](io/c-string-grid-io.md)
+
 ### Math
 * [Modular Exponentiation (`powmod`)](math/modular-exponentiation.md)
 <!-- NOTES:END -->
