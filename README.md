@@ -1,7 +1,7 @@
 # Algorithm and Coding Problems
 
 <!-- BADGES:START -->
-![Total Solved](https://img.shields.io/badge/Total%20Solved-84-brightgreen) ![Current Streak](https://img.shields.io/badge/Current%20Streak-1d-orange) ![Longest Streak](https://img.shields.io/badge/Longest%20Streak-5d-blue) ![Median / Active Day](https://img.shields.io/badge/Median%20/%20Active%20Day-6-purple) [![Notes](https://img.shields.io/badge/Notes-5-teal)](notes/README.md)
+![Total Solved](https://img.shields.io/badge/Total%20Solved-86-brightgreen) ![Current Streak](https://img.shields.io/badge/Current%20Streak-2d-orange) ![Longest Streak](https://img.shields.io/badge/Longest%20Streak-5d-blue) ![Median / Active Day](https://img.shields.io/badge/Median%20/%20Active%20Day-6-purple) [![Notes](https://img.shields.io/badge/Notes-5-teal)](notes/README.md)
 <!-- BADGES:END -->
 
 A personal archive of my solutions to algorithmic and coding problems, written (mostly) in C++ and Python.
@@ -33,16 +33,16 @@ VS Code will automatically:
 | :--- | :---: | :---: | :---: | :---: |
 | Advent of Code | 0 | 11 | 0 | **11** |
 | Codeforces | 15 | 20 | 3 | **38** |
-| CSES | 7 | 0 | 28 | **35** |
-| **Total** | **22** | **31** | **31** | **84** |
+| CSES | 9 | 0 | 28 | **37** |
+| **Total** | **24** | **31** | **31** | **86** |
 
 ### Recent Solves
 
 | Date | Site | Problem | Language |
 | :--- | :--- | :--- | :---: |
+| 2026-12-17 | CSES | [`1073_towers`](cses/02-sorting-and-searching/1073_towers.cpp) | C++ |
+| 2026-12-17 | CSES | [`1141_playlist`](cses/02-sorting-and-searching/1141_playlist.cpp) | C++ |
 | 2026-12-16 | Codeforces | [`2295C`](codeforces/2295C.cpp) | C++ |
 | 2026-12-16 | Codeforces | [`2295B`](codeforces/2295B.cpp) | C++ |
 | 2026-12-16 | Codeforces | [`2295A`](codeforces/2295A.c) | C |
-| 2026-12-11 | CSES | [`1625_grid_path_description`](cses/01-introductory-problems/1625_grid_path_description.c) | C |
-| 2026-12-11 | CSES | [`1743_string_reorder`](cses/01-introductory-problems/1743_string_reorder.c) | C |
 <!-- STATS:END -->
